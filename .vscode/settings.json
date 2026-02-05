@@ -1,0 +1,83 @@
+{
+    "accessibility.verbosity.inlineChat": false,
+    "accessibility.verbosity.panelChat": false,
+    "ansible.lightspeed.suggestions.waitWindow": 360000,
+    "chat.agent.codeBlockProgress": false,
+    "chat.agent.enabled": false,
+    "chat.agent.maxRequests": 0,
+    "chat.agent.thinking.collapsedTools": "always",
+    "chat.agent.thinking.generateTitles": false,
+    "chat.commandCenter.enabled": false,
+    "chat.detectParticipant.enabled": false,
+    "chat.disableAIFeatures": true,
+    "chat.extensionTools.enabled": false,
+    "chat.focusWindowOnConfirmation": false,
+    "chat.implicitContext.enabled": {
+        "panel": "never"
+    },
+    "chat.implicitContext.suggestedContext": false,
+    "chat.instructionsFilesLocations": {
+        ".github/instructions": false
+    },
+    "chat.mcp.access": "none",
+    "chat.mcp.autostart": "never",
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": false,
+        "windsurf": false,
+        "cursor-global": false,
+        "cursor-workspace": false
+    },
+    "chat.notifyWindowOnConfirmation": false,
+    "chat.notifyWindowOnResponseReceived": false,
+    "chat.promptFiles": false,
+    "chat.promptFilesLocations": {
+        ".github/prompts": false
+    },
+    "chat.sendElementsToChat.attachCSS": false,
+    "chat.sendElementsToChat.attachImages": false,
+    "chat.sendElementsToChat.enabled": false,
+    "chat.setupFromDialog": false,
+    "chat.showAgentSessionsViewDescription": false,
+    "chat.tools.edits.autoApprove": { "**/*": false },
+    "chat.tools.terminal.enableAutoApprove": false,
+    "chat.tools.todos.showWidget": false,
+    "chat.useAgentsMdFile": false,
+    "chat.useFileStorage": false,
+    "chat.viewSessions.enabled": false,
+    "chat.viewTitle.enabled": false,
+    "chat.viewWelcome.enabled": false,
+    "dataWrangler.experiments.copilot.enabled": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "github.copilot.editor.enableAutoCompletions": false,
+    "github.copilot.editor.enableCodeActions": false,
+    "github.copilot.enable": false,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.renameSuggestions.triggerAutomatically": false,
+    "githubPullRequests.codingAgent.enabled": false,
+    "githubPullRequests.experimental.chat": false,
+    "gitlab.duoChat.enabled": false,
+    "inlineChat.holdToSpeech": false,
+    "inlineChat.lineNaturalLanguageHint": false,
+    "lldb.library": "/usr/lib/liblldb.so",
+    "lldb.launch.expressions": "native",
+    "mcp": {
+        "inputs": [],
+        "servers": {}
+    },
+    "notebook.experimental.generate": false,
+    "python.analysis.aiCodeActions": {
+        "convertFormatString": false,
+        "convertLambdaToNamedFunction": false,
+        "generateDocstring": false,
+        "generateSymbol": false,
+        "implementAbstractClasses": false
+    },
+    "python.experiments.enabled": false,
+    "redhat.telemetry.enabled": false,
+    "remote.SSH.experimental.chat": false,
+    "telemetry.feedback.enabled": false,
+    "terminal.integrated.initialHint": false,
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.settings.showAISearchToggle": false
+}

@@ -1,0 +1,17 @@
+{
+	"build": {
+		"dockerfile": "./Dockerfile",
+		"context": "."
+	},
+	"remoteUser": "vscode",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"swiftlang.swift-vscode"
+			]
+		}
+	},
+	"containerEnv": {
+        	"SHELL": "/bin/bash"
+	}
+}

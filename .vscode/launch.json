@@ -1,0 +1,95 @@
+{
+    "initCommands": ["settings set target.disable-aslr false"],
+    "disableASLR": false,
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "name": "Launch Swift Executable",
+            "program": "${workspaceRoot}/.build/debug/sayHi",
+            "args": [],
+            "env": {},
+            "cwd": "${workspaceRoot}"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:00}",
+            "name": "Debug sayHi",
+            "target": "sayHi",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug sayHi"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:00}",
+            "name": "Release sayHi",
+            "target": "sayHi",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release sayHi"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:hw-01-part-d-anatevka-xD}",
+            "name": "Debug rockPaperScissors",
+            "target": "rockPaperScissors",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug rockPaperScissors"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:hw-01-part-d-anatevka-xD}",
+            "name": "Release rockPaperScissors",
+            "target": "rockPaperScissors",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release rockPaperScissors"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:hw-01-part-d-anatevka-xD}",
+            "name": "Debug RockPaperScissors",
+            "target": "RockPaperScissors",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug RockPaperScissors"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:hw-01-part-d-anatevka-xD}",
+            "name": "Release RockPaperScissors",
+            "target": "RockPaperScissors",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release RockPaperScissors"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:hw-01-part-d-anatevka-xD}",
+            "name": "Debug partD",
+            "target": "partD",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug partD"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:hw-01-part-d-anatevka-xD}",
+            "name": "Release partD",
+            "target": "partD",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release partD"
+        }
+    ]
+}
