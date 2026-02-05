@@ -4,7 +4,7 @@
 import PackageDescription
 
 let package: Package = Package(
-    name: "2026-Spring-UAF-CS202/hw-01-part-d-anatevka-xD",
+    name: "rps",
 
     platforms: [.macOS(.v13)], // Ignored on Linux and Windows
     
